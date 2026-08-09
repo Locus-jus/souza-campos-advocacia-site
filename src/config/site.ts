@@ -39,13 +39,13 @@ export const SITE = {
   email: 'contato@souzaecampos.com.br',
 
   /** Formato internacional (55 + DDD + número), para links "tel:". */
-  phone: '+55 (11) 0000-0000',
+  phone: '+55 (31) 9 9792-5992',
 
   /** Formato de exibição no Brasil. */
-  phoneLabel: '(11) 0000-0000',
+  phoneLabel: '(31) 9 9792-5992',
 
-  /** WhatsApp somente números (55 + DDD + número). */
-  whatsapp: '5511000000000',
+  /** WhatsApp somente números (55 + número). */
+  whatsapp: '5531979215992',
 
   /** Endereço placeholder — substitua pelo endereço real. */
   address: 'Av. Paulista, 0000 — Cj. 000, Bela Vista\nSão Paulo — SP, 01310-100',
