@@ -15,7 +15,7 @@
 
 import { cn } from '@/lib/utils';
 import { SITE } from '@/config/site';
-import { LogoMark } from './LogoMark';
+import { Img } from './Img';
 
 type LogoProps = {
   variant?: 'horizontal' | 'stacked';
@@ -29,7 +29,13 @@ export function Logo({ variant = 'horizontal', className }: LogoProps) {
     <span
       className={cn('inline-flex items-center', stacked ? 'flex-col gap-4' : 'gap-3.5', className)}
     >
-      <LogoMark className={cn('h-12 w-12 shrink-0', stacked && 'h-14 w-14')} />
+      <Img
+        src="/images/logo/logo-souza-campos.jpeg"
+        alt="Souza & Campos"
+        width={1280}
+        height={1280}
+        className={cn('h-12 w-12 shrink-0 rounded-sm object-contain', stacked && 'h-14 w-14')}
+      />
 
       <span
         className={cn(
