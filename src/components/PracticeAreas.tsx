@@ -15,8 +15,7 @@ import {
   Briefcase,
   Users,
   ShoppingCart,
-  Landmark,
-  FileSignature,
+  ScrollText,
   HandCoins,
   ArrowRight,
   type LucideIcon,
@@ -27,13 +26,12 @@ import { Reveal } from './Reveal';
 
 /** Mapa chave (data) -> ícone Lucide. Se adicionar aqui, ajuste as chaves. */
 const ICONS: Record<PracticeAreaKey, LucideIcon> = {
-  civil: Scale,
+  previdenciario: HandCoins,
   trabalho: Briefcase,
+  civil: Scale,
+  sucessoes: ScrollText,
   familia: Users,
   consumidor: ShoppingCart,
-  consultoria: Landmark,
-  contratos: FileSignature,
-  previdenciario: HandCoins,
 };
 
 export function PracticeAreas() {

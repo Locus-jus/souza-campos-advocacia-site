@@ -32,13 +32,12 @@ export const CONTACT = {
 
   /** Opções do campo "Área de interesse" do formulário. */
   areaOptions: [
-    { value: 'direito-civil', label: 'Direito Civil' },
+    { value: 'previdenciario', label: 'Direito Previdenciário' },
     { value: 'direito-trabalho', label: 'Direito do Trabalho' },
+    { value: 'direito-civil', label: 'Direito Civil' },
+    { value: 'sucessoes', label: 'Sucessões' },
     { value: 'direito-familia', label: 'Direito de Família' },
     { value: 'direito-consumidor', label: 'Direito do Consumidor' },
-    { value: 'consultoria', label: 'Consultoria Jurídica' },
-    { value: 'contratos', label: 'Contratos e Obrigações' },
-    { value: 'previdenciario', label: 'Direito Previdenciário' },
     { value: 'outros', label: 'Outra área / Não sei' },
   ] as ContactOption[],
 } as const;
