@@ -38,8 +38,8 @@ export const TEAM: TeamMember[] = [
     name: 'Cinara Campos',
     role: 'Advogada · Co-fundadora',
     photo: TEAM_IMAGE_2,
-    bio: 'Co-fundadora especialista em Direito do Trabalho. Atua com rigor técnico e olhar humano, buscando sempre o melhor desfecho para cada cliente.',
-    specialties: ['Direito do Trabalho', 'Direito do Consumidor', 'Previdência'],
+    bio: 'Cofundadora do escritório Souza & Campos, onde atua com dedicação e excelência na defesa dos interesses de seus clientes. Especialista em Direito do Trabalho e Direito Civil, construiu uma trajetória sólida marcada pela busca constante de soluções jurídicas eficazes e personalizadas. Sua visão é de que a advocacia deve unir rigor técnico e sensibilidade humana, oferecendo não apenas respaldo jurídico, mas também segurança e tranquilidade diante dos desafios legais.',
+    specialties: ['Direito do Trabalho', 'Direito Civil'],
     profileHref: '#contato',
   },
 ];
