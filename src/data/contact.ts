@@ -39,6 +39,7 @@ export const CONTACT = {
     { value: 'direito-consumidor', label: 'Direito do Consumidor' },
     { value: 'consultoria', label: 'Consultoria Jurídica' },
     { value: 'contratos', label: 'Contratos e Obrigações' },
+    { value: 'previdenciario', label: 'Direito Previdenciário' },
     { value: 'outros', label: 'Outra área / Não sei' },
   ] as ContactOption[],
 } as const;

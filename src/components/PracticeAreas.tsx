@@ -17,6 +17,7 @@ import {
   ShoppingCart,
   Landmark,
   FileSignature,
+  HandCoins,
   ArrowRight,
   type LucideIcon,
 } from 'lucide-react';
@@ -32,6 +33,7 @@ const ICONS: Record<PracticeAreaKey, LucideIcon> = {
   consumidor: ShoppingCart,
   consultoria: Landmark,
   contratos: FileSignature,
+  previdenciario: HandCoins,
 };
 
 export function PracticeAreas() {

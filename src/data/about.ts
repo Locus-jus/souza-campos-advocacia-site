@@ -42,6 +42,6 @@ export const ABOUT = {
   stats: [
     { value: '15', suffix: '+', label: 'Anos de atuação' },
     { value: '750', suffix: '+', label: 'Clientes atendidos' },
-    { value: '08', suffix: '', label: 'Áreas de especialidade' },
+    { value: '07', suffix: '', label: 'Áreas de especialidade' },
   ],
 } as const;

@@ -1,6 +1,6 @@
 /**
  * =====================================================
- * EQUIPE — CARDS DE ADVOGADAS
+ * EQUIPE — CARDS DAS CO-FUNDADORAS
  * =====================================================
  *
  * COMO EDITAR:
@@ -10,7 +10,7 @@
  *    src/config/images.ts e no diretório /public/images/team.
  */
 
-import { TEAM_IMAGE_1, TEAM_IMAGE_2 } from '@/config/images'
+import { TEAM_IMAGE_1, TEAM_IMAGE_2 } from '@/config/images';
 
 export type TeamMember = {
   id: number;
@@ -26,20 +26,20 @@ export type TeamMember = {
 export const TEAM: TeamMember[] = [
   {
     id: 1,
-    name: 'Dra. Mariana Souza',
-    role: 'Advogada',
+    name: 'Maralisa Souza',
+    role: 'Advogada · Co-fundadora',
     photo: TEAM_IMAGE_1,
-    bio: 'Fundadora do escritório, com experiência em Direito Civil, Família e contratos. Conduz os casos com escuta atenta, estratégia precisa e confiança.',
+    bio: 'Co-fundadora do escritório, com experiência em Direito Civil, Família e contratos. Conduz os casos com escuta atenta, estratégia precisa e confiança.',
     specialties: ['Direito Civil', 'Direito de Família', 'Contratos'],
     profileHref: '#contato',
   },
   {
     id: 2,
-    name: 'Dra. Camila Campos',
-    role: 'Advogada',
+    name: 'Cinara Campos',
+    role: 'Advogada · Co-fundadora',
     photo: TEAM_IMAGE_2,
-    bio: 'Especialista em relações de trabalho e direito do consumidor. Defende com rigor técnico e olhar humano, buscando sempre o melhor desfecho para cada cliente.',
-    specialties: ['Direito do Trabalho', 'Direito do Consumidor', 'Consultoria'],
+    bio: 'Co-fundadora especialista em relações de trabalho, consumo e previdência. Atua com rigor técnico e olhar humano, buscando sempre o melhor desfecho para cada cliente.',
+    specialties: ['Direito do Trabalho', 'Direito do Consumidor', 'Previdência'],
     profileHref: '#contato',
   },
 ];

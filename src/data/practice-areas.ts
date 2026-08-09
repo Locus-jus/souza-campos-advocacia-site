@@ -1,13 +1,13 @@
 /**
  * =====================================================
- * ÁREAS DE ATUAÇÃO — 6 CARDS PREMIUM
+ * ÁREAS DE ATUAÇÃO — CARDS PREMIUM
  * =====================================================
  *
  * COMO EDITAR:
  *  - Adicione/remova itens livremente. O layout em grid
  *    se reorganiza sozinho (3 por linha no desktop).
  *  - "icon" aceita as chaves: civil | trabalho | familia
- *    | consumidor | consultoria | contratos.
+ *    | consumidor | consultoria | contratos | previdenciario.
  *  - "points" são os destaques exibidos dentro do card.
  */
 
@@ -17,7 +17,8 @@ export type PracticeAreaKey =
   | 'familia'
   | 'consumidor'
   | 'consultoria'
-  | 'contratos';
+  | 'contratos'
+  | 'previdenciario';
 
 export type PracticeArea = {
   key: PracticeAreaKey;
@@ -70,5 +71,12 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     description:
       'Elaboração, revisão e negociação de contratos com visão técnica e comercial.',
     points: ['Contratos civis e empresariais', 'Revisão e renegociação', 'Cláusulas de proteção'],
+  },
+  {
+    key: 'previdenciario',
+    title: 'Direito Previdenciário',
+    description:
+      'Assessoria em benefícios do INSS e previdência, do planejamento à revisão de valores.',
+    points: ['Aposentadorias e pensões', 'Benefícios por incapacidade', 'Planejamento previdenciário'],
   },
 ];

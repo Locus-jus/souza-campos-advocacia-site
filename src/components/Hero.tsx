@@ -2,18 +2,19 @@
 
 /**
  * =====================================================
- * HERO — CAPA EDITORIAL (A PRIMEIRA IMPRESSÃO DO SITE)
+ * HERO — CAPA EDITORIAL COM IMAGEM DE FUNDO
  * =====================================================
  *
- * Layout desktop:
- *  - 45% conteúdo textual / 55% imagem (grid).
- *  - Overlay obrigatório: gradiente horizontal que escurece
- *    a extremidade do conteúdo e revela a foto à direita.
+ * A imagem ocupa TODO o fundo do hero (efeito
+ * cinematográfico), com o overlay escuro que garante a
+ * leitura do texto à esquerda.
  *
- * Layout mobile:
- *  - Imagem no topo, texto abaixo, botões empilhados.
- *
- * A IMAGEM é controlada por HERO_IMAGE (src/config/images.ts).
+ * COMO TROCAR A IMAGEM DE FUNDO:
+ *   1. Coloque sua foto em  /public/images/hero/
+ *      (preferência: retrato vertical, resolução
+ *      mínima 1600x2000px, fundo neutro).
+ *   2. Atualize o caminho em  src/config/images.ts
+ *      (constante HERO_IMAGE). Nada mais a alterar.
  */
 
 import Image from 'next/image';
@@ -23,18 +24,18 @@ import { HERO_IMAGE } from '@/config/images';
 import { stagger, fadeUp } from '@/lib/animations';
 
 const OVERLAY_DESKTOP =
-  'linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.72) 35%, rgba(0,0,0,.38) 100%)';
+  'linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.78) 42%, rgba(0,0,0,.32) 100%)';
 
 export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-svh flex-col bg-onyx lg:grid lg:grid-cols-[45fr_55fr] lg:bg-onyx-deep"
+      className="relative flex min-h-svh flex-col overflow-hidden bg-onyx"
     >
-      {/** ------------------------------------------------ */}
-      {/** Bloco da imagem (mobile: topo; desktop: direita) */}
-      {/** ------------------------------------------------ */}
-      <div className="relative order-1 h-[58vh] min-h-[380px] lg:order-2 lg:h-auto lg:min-h-0">
+      {/** -------------------------------------------------- */}
+      {/** IMAGEM DE FUNDO (editável em src/config/images.ts) */}
+      {/** -------------------------------------------------- */}
+      <div className="absolute inset-0">
         <Image
           src={HERO_IMAGE}
           alt="Advogada em retrato de estúdio, em pé com os braços cruzados, transmitindo confiança e acolhimento"
@@ -42,28 +43,31 @@ export function Hero() {
           priority
           fetchPriority="high"
           quality={92}
-          sizes="(min-width: 1024px) 55vw, 100vw"
-          className="object-cover object-[62%_18%]"
+          sizes="100vw"
+          className="object-cover object-[62%_12%]"
         />
 
-        {/* Overlay mobile (de baixo para cima). */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/25 to-black/75 lg:hidden"
-        />
-
-        {/* Overlay desktop obrigatório (da esquerda para a direita). */}
+        {/* Overlay desktop obrigatório (gradiente da esquerda p/ direita). */}
         <div
           aria-hidden="true"
           className="absolute inset-0 hidden lg:block"
           style={{ background: OVERLAY_DESKTOP }}
         />
+
+        {/*
+         * Overlay mobile: reforça o escurecimento no topo e
+         * na base para manter o texto legível em tela pequena.
+         */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/35 to-black/90 lg:hidden"
+        />
       </div>
 
-      {/** ------------------------------------------------ */}
-      {/** Conteúdo textual (mobile: abaixo; desktop: 45%)  */}
-      {/** ------------------------------------------------ */}
-      <div className="relative z-10 order-2 flex flex-1 flex-col items-start justify-center px-5 pb-24 pt-10 sm:px-8 lg:order-1 lg:min-h-screen lg:px-[7vw] lg:pb-12 lg:pr-10">
+      {/** -------------------------------------------------- */}
+      {/* Conteúdo textual (45% do layout no desktop)          */}
+      {/** -------------------------------------------------- */}
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col items-start justify-center px-5 pb-24 pt-32 sm:px-8 lg:px-10 lg:pb-16 lg:pt-28">
         <motion.div
           variants={stagger(0.14, 0.1)}
           initial="hidden"
@@ -110,7 +114,10 @@ export function Hero() {
               className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gold px-8 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-onyx shadow-[0_16px_40px_-12px_rgba(199,154,62,.55)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-pale"
             >
               Agendar Atendimento
-              <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
+              <ArrowRight
+                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                aria-hidden="true"
+              />
             </a>
             <a
               href="#sobre"
@@ -120,20 +127,23 @@ export function Hero() {
             </a>
           </motion.div>
         </motion.div>
-
-        {/* Indicador discreto de rolagem (desktop) */}
-        <motion.a
-          href="#sobre"
-          aria-label="Rolar para a seção Sobre o escritório"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.2, duration: 1 }}
-          className="absolute bottom-8 left-[7vw] hidden items-center gap-3 text-[10px] uppercase tracking-[0.3em] text-steel transition-colors hover:text-gold-pale lg:flex"
-        >
-          <span aria-hidden="true" className="inline-block h-8 w-px overflow-hidden bg-gradient-to-b from-transparent via-gold/40 to-gold-pale" />
-          Explorar
-        </motion.a>
       </div>
+
+      {/* Indicador discreto de rolagem (desktop) */}
+      <motion.a
+        href="#sobre"
+        aria-label="Rolar para a seção Sobre o escritório"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 1.2, duration: 1 }}
+        className="absolute bottom-8 left-[3vw] z-10 hidden items-center gap-3 text-[10px] uppercase tracking-[0.3em] text-steel transition-colors hover:text-gold-pale sm:flex lg:left-[4vw]"
+      >
+        <span
+          aria-hidden="true"
+          className="inline-block h-8 w-px bg-gradient-to-b from-transparent via-gold/40 to-gold-pale"
+        />
+        Explorar
+      </motion.a>
     </section>
   );
 }
