@@ -12,12 +12,12 @@
  * Imagem editável em src/config/images.ts (ABOUT_IMAGE).
  */
 
-import Image from 'next/image';
 import { BadgeCheck, ArrowRight } from 'lucide-react';
 import { ABOUT } from '@/data/about';
 import { ABOUT_IMAGE } from '@/config/images';
 import { Reveal } from './Reveal';
 import { SectionHeader } from './SectionHeader';
+import { Img } from './Img';
 
 export function About() {
   return (
@@ -28,7 +28,7 @@ export function About() {
         {/* ------------------------------------------------ */}
         <Reveal className="relative order-1">
           <div className="group relative aspect-[4/5] overflow-hidden rounded-[24px] border border-gold/15 bg-onyx-card sm:aspect-[4/4.2]">
-            <Image
+            <Img
               src={ABOUT_IMAGE}
               alt="As duas advogadas do escritório Souza & Campos lado a lado, em retrato de estúdio com postura segura e acolhedora"
               fill

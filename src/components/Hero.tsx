@@ -17,11 +17,11 @@
  *      (constante HERO_IMAGE). Nada mais a alterar.
  */
 
-import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { HERO_IMAGE } from '@/config/images';
 import { stagger, fadeUp } from '@/lib/animations';
+import { Img } from './Img';
 
 const OVERLAY_DESKTOP =
   'linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.78) 42%, rgba(0,0,0,.32) 100%)';
@@ -36,13 +36,12 @@ export function Hero() {
       {/** IMAGEM DE FUNDO (editável em src/config/images.ts) */}
       {/** -------------------------------------------------- */}
       <div className="absolute inset-0">
-        <Image
+        <Img
           src={HERO_IMAGE}
           alt="Advogada em retrato de estúdio, em pé com os braços cruzados, transmitindo confiança e acolhimento"
           fill
           priority
           fetchPriority="high"
-          quality={92}
           sizes="100vw"
           className="object-cover object-[62%_12%]"
         />

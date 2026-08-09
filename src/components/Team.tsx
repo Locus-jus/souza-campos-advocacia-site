@@ -11,11 +11,11 @@
  *   2. Ajuste o caminho em src/config/images.ts.
  */
 
-import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import { TEAM } from '@/data/team';
 import { SectionHeader } from './SectionHeader';
 import { Reveal } from './Reveal';
+import { Img } from './Img';
 
 export function Team() {
   return (
@@ -33,7 +33,7 @@ export function Team() {
               <article className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-gold/12 bg-onyx-card transition-all duration-500 hover:-translate-y-1.5 hover:border-gold/35 hover:shadow-[0_24px_60px_rgba(0,0,0,.4)]">
                 {/** Foto */}
                 <div className="relative aspect-[4/5] overflow-hidden">
-                  <Image
+                  <Img
                     src={member.photo}
                     alt={`${member.name}, advogada do escritório Souza & Campos`}
                     fill
