@@ -41,7 +41,7 @@ export const ABOUT = {
   /** Indicadores editáveis exibidos no rodapé da seção. */
   stats: [
     { value: '02', suffix: '', label: 'Advogadas co-fundadoras' },
-    { value: '07', suffix: '', label: 'Áreas de especialidade' },
+    { value: '06', suffix: '', label: 'Áreas de especialidade' },
     { value: '100', suffix: '%', label: 'Comprometimento' },
   ],
 } as const;
