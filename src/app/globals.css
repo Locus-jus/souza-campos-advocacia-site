@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/**
+ * =====================================================
+ * TEMA — SOUZA & CAMPOS
+ * =====================================================
+ * Paleta oficial:
+ *  - Base escura : #000000 · #0B0B0D · #121417
+ *  - Dourados    : #C79A3E · #D4AE5A · #E0BE74
+ *  - Tons claros : #F8F7F4 · #EDEAE4 · #A7ADB5 · #B8BEC7
+ *
+ * Regra: o preto profundo domina; o dourado é usado em
+ * detalhes de destaque, nunca em excesso.
+ */
+
+@theme {
+  /* ---- Base escura ---- */
+  --color-onyx: #000000;
+  --color-onyx-deep: #0b0b0d;
+  --color-onyx-card: #121417;
+
+  /* ---- Dourados ---- */
+  --color-gold: #c79a3e;
+  --color-gold-light: #d4ae5a;
+  --color-gold-pale: #e0be74;
+
+  /* ---- Tons claros ---- */
+  --color-ivory: #f8f7f4;
+  --color-ivory-soft: #edeae4;
+  --color-steel: #a7adb5;
+  --color-steel-light: #b8bec7;
+
+  /* ---- Tipografia ---- */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-onyx);
+    color: var(--color-ivory);
+    font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Seleção de texto em dourado. */
+  ::selection {
+    background-color: rgba(199, 154, 62, 0.95);
+    color: #000000;
+  }
+
+  /* Foco visível para navegação por teclado (WCAG 2.2). */
+  :focus-visible {
+    outline: 2px solid var(--color-gold-pale);
+    outline-offset: 3px;
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 128" role="img" aria-label="Logotipo Souza & Campos">
+  <defs>
+    <linearGradient id="goldL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0BE74"/>
+      <stop offset="55%" stop-color="#D4AE5A"/>
+      <stop offset="100%" stop-color="#C79A3E"/>
+    </linearGradient>
+  </defs>
+  <!-- Símbolo: três pilares + arco elíptico -->
+  <g stroke-linecap="round">
+    <path d="M104 56 Q130 16 156 56" fill="none" stroke="url(#goldL)" stroke-width="3"/>
+    <path d="M110 56 Q130 18 150 56" fill="none" stroke="url(#goldL)" stroke-width="2" opacity="0.8"/>
+    <rect x="102" y="52" width="7" height="30" rx="2" fill="none" stroke="url(#goldL)" stroke-width="2.5"/>
+    <rect x="126.5" y="46" width="7" height="36" rx="2" fill="url(#goldL)"/>
+    <rect x="151" y="52" width="7" height="30" rx="2" fill="none" stroke="url(#goldL)" stroke-width="2.5"/>
+    <rect x="99" y="80" width="62" height="1.8" rx="0.9" fill="url(#goldL)" opacity="0.85"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="215" y="62" text-anchor="middle" font-family="&quot;Cormorant Garamond&quot;, Georgia, serif" font-size="27" font-weight="600" letter-spacing="9" fill="#F8F7F4">SOUZA <tspan fill="#C79A3E">&amp;</tspan> CAMPOS</text>
+  <!-- Linha institucional -->
+  <text x="215" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="6.5" fill="#A7ADB5">ADVOCACIA E CONSULTORIA JURÍDICA</text>
+</svg>
