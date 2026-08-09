@@ -22,6 +22,7 @@ import { motion } from 'framer-motion';
 import { HERO_IMAGE } from '@/config/images';
 import { stagger, fadeUp } from '@/lib/animations';
 import { Img } from './Img';
+import { SITE } from '@/config/site';
 
 const OVERLAY_DESKTOP =
   'linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.78) 42%, rgba(0,0,0,.32) 100%)';
@@ -109,10 +110,12 @@ export function Hero() {
             className="mt-11 flex w-full flex-col gap-4 sm:w-auto sm:flex-row sm:items-center"
           >
             <a
-              href="#contato"
+              href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de agendar um atendimento.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gold px-8 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-onyx shadow-[0_16px_40px_-12px_rgba(199,154,62,.55)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-pale"
             >
-              Agendar Atendimento
+              Conversar no WhatsApp
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                 aria-hidden="true"

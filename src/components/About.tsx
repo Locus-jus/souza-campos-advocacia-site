@@ -27,13 +27,13 @@ export function About() {
         {/* Imagem institucional (dupla de advogadas)         */}
         {/* ------------------------------------------------ */}
         <Reveal className="relative order-1">
-          <div className="group relative aspect-[4/5] overflow-hidden rounded-[24px] border border-gold/15 bg-onyx-card sm:aspect-[4/4.2]">
+          <div className="group relative aspect-[4/5] overflow-hidden rounded-[24px] border border-gold/15 bg-onyx-card sm:aspect-[4/3.8]">
             <Img
               src={ABOUT_IMAGE}
               alt="As duas advogadas do escritório Souza & Campos lado a lado, em retrato de estúdio com postura segura e acolhedora"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+              className="object-cover object-[50%_25%] transition-transform duration-700 ease-out group-hover:scale-[1.025]"
             />
             {/* Moldura interna dourada */}
             <div aria-hidden="true" className="pointer-events-none absolute inset-6 rounded-2xl border border-gold/30" />

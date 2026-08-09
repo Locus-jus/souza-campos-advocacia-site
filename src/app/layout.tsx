@@ -15,6 +15,7 @@ import { Cormorant_Garamond, Inter } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
+import { WhatsAppButton } from '@/components/WhatsAppButton';
 import { SITE } from '@/config/site';
 
 /* ------------------------------------------------------------------ */
@@ -164,6 +165,7 @@ export default function RootLayout({
         <main id="conteudo">{children}</main>
 
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );
