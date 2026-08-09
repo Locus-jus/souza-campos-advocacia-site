@@ -5,7 +5,7 @@ import { SITE } from '@/config/site';
 export function WhatsAppButton() {
   return (
     <a
-      href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de agendar um atendimento.')}`}
+      href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de saber mais.')}`}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Conversar no WhatsApp"

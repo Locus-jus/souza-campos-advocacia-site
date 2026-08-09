@@ -82,7 +82,7 @@ export function Header() {
             </a>
           ))}
           <a
-            href="https://wa.me/5531979215992?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento."
+                  href="https://wa.me/5531979215992?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais."
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full bg-gold px-6 py-2.5 text-sm font-semibold uppercase tracking-wider text-onyx transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-pale"
@@ -135,7 +135,7 @@ export function Header() {
               ))}
               <li className="pt-6">
                 <a
-                  href="https://wa.me/5531979215992?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento."
+            href="https://wa.me/5531979215992?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais."
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setOpen(false)}

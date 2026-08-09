@@ -29,8 +29,8 @@ export const TEAM: TeamMember[] = [
     name: 'Maralisa Souza',
     role: 'Advogada · Co-fundadora',
     photo: TEAM_IMAGE_1,
-    bio: 'Co-fundadora do escritório, especialista em Direito Previdenciário com experiência em Direito Civil e Família. Conduz os casos com escuta atenta, estratégia precisa e confiança.',
-    specialties: ['Direito Previdenciário', 'Direito Civil', 'Direito de Família'],
+    bio: 'Cofundadora do escritório Souza & Campos, onde exerce sua atuação com excelência e dedicação. Especialista em Direito Previdenciário e Direito do Trabalho, construiu uma carreira sólida marcada pela busca constante de soluções jurídicas eficazes e pela defesa dos direitos de seus clientes. Reconhecida por sua competência técnica e postura ética, Maralisa acredita que a advocacia deve ser exercida com responsabilidade social e sensibilidade humana, oferecendo não apenas respaldo jurídico, mas também segurança e confiança em momentos decisivos.',
+    specialties: ['Direito Previdenciário', 'Direito do Trabalho', 'Direito Civil'],
     profileHref: '#contato',
   },
   {

@@ -110,7 +110,7 @@ export function Hero() {
             className="mt-11 flex w-full flex-col gap-4 sm:w-auto sm:flex-row sm:items-center"
           >
             <a
-              href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de agendar um atendimento.')}`}
+              href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de saber mais.')}`}
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gold px-8 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-onyx shadow-[0_16px_40px_-12px_rgba(199,154,62,.55)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-pale"

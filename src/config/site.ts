@@ -45,7 +45,7 @@ export const SITE = {
   ],
 
   /** WhatsApp somente números (55 + número). */
-  whatsapp: '5538999307168',
+  whatsapp: '5531979215992',
 
   /** Endereço institucional. */
   address: 'Rua Desembargador Elias Pintos, 296\nCurvelo — MG',
