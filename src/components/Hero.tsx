@@ -44,7 +44,7 @@ export function Hero() {
           priority
           fetchPriority="high"
           sizes="100vw"
-          className="object-cover object-[62%_12%]"
+          className="object-cover object-[55%_20%]"
         />
 
         {/* Overlay desktop obrigatório (gradiente da esquerda p/ direita). */}
