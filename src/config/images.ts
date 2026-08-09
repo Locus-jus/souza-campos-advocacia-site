@@ -11,8 +11,7 @@
  * COMO TROCAR A IMAGEM PRINCIPAL DO HERO
  * -----------------------------------------------------
  * 1. Substitua o arquivo:
- *      /public/images/hero/hero-main.svg
- *    (ou gere uma foto .jpg e crie /public/images/hero/)
+ *      /public/images/hero/hero-main.jpeg
  *
  * 2. Mantenha preferência por:
  *    - retratos verticais (3:4 ou mais altos);
@@ -26,20 +25,20 @@
  *    internas e cache do CDN.
  */
 
-/** Imagem principal do HERO (retrato de estúdio). */
-export const HERO_IMAGE = '/images/hero/hero-main.svg';
+/** Imagem principal do HERO (fundo do hero — retrato de estúdio). */
+export const HERO_IMAGE = '/images/hero/hero-main.jpeg';
 
 /** Imagem institucional "As duas advogadas" (seção Sobre). */
-export const ABOUT_IMAGE = '/images/team/dupla-advogadas.svg';
+export const ABOUT_IMAGE = '/images/team/dupla-advogadas.jpeg';
 
-/** Retrato da advogada 1 (card 1 da Equipe). */
-export const TEAM_IMAGE_1 = '/images/team/advogada-1.svg';
+/** Retrato da advogada 1 — Maralisa Souza (card 1 da Equipe). */
+export const TEAM_IMAGE_1 = '/images/team/advogada-1.jpeg';
 
-/** Retrato da advogada 2 (card 2 da Equipe). */
-export const TEAM_IMAGE_2 = '/images/team/advogada-2.svg';
+/** Retrato da advogada 2 — Cinara Campos (card 2 da Equipe). */
+export const TEAM_IMAGE_2 = '/images/team/advogada-2.jpeg';
 
-/** Logotipo estático em arquivo (assets / Open Graph). */
-export const LOGO_IMAGE = '/images/logo/logo-souza-campos.svg';
+/** Logotipo estático em arquivo (assets). */
+export const LOGO_IMAGE = '/images/logo/logo-souza-campos.jpeg';
 
 /**
  * Objeto consolidado (compatível com o restante do código).

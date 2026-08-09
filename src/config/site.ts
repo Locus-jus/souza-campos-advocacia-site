@@ -61,5 +61,5 @@ export const SITE = {
   foundingYear: 2020,
 
   /** Imagem padrão de compartilhamento social (Open Graph). */
-  ogImage: '/images/hero/hero-main.svg',
+  ogImage: '/images/hero/hero-main.jpeg',
 } as const;
