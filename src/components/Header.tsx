@@ -82,10 +82,12 @@ export function Header() {
             </a>
           ))}
           <a
-            href="#contato"
+            href="https://wa.me/5531979215992?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento."
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full bg-gold px-6 py-2.5 text-sm font-semibold uppercase tracking-wider text-onyx transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-pale"
           >
-            Agendar Atendimento
+            Conversar no WhatsApp
           </a>
         </nav>
 
@@ -133,11 +135,13 @@ export function Header() {
               ))}
               <li className="pt-6">
                 <a
-                  href="#contato"
+                  href="https://wa.me/5531979215992?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento."
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
                   className="block w-full rounded-full bg-gold px-6 py-3.5 text-center text-sm font-semibold uppercase tracking-wider text-onyx transition-colors hover:bg-gold-pale"
                 >
-                  Agendar Atendimento
+                  Conversar no WhatsApp
                 </a>
               </li>
             </ul>
