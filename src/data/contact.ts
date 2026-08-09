@@ -25,8 +25,7 @@ export const CONTACT = {
     'Envie sua mensagem ou agende um atendimento. Retomamos o contato com total confidencialidade e responsabilidade.',
 
   /** Fonte única para os dados de contato (config/site.ts). */
-  phone: SITE.phone,
-  phoneLabel: SITE.phoneLabel,
+  phones: SITE.phones,
   email: SITE.email,
   address: SITE.address,
   hours: SITE.hours,

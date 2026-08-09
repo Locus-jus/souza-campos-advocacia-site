@@ -36,19 +36,19 @@ export const SITE = {
   url: 'https://www.souzaecampos.com.br',
 
   /** E-mail institucional exibido nas seções de contato. */
-  email: 'contato@souzaecampos.com.br',
+  email: 'escritoriosouzaecampos@gmail.com',
 
-  /** Formato internacional (55 + DDD + número), para links "tel:". */
-  phone: '+55 (31) 9 9792-5992',
-
-  /** Formato de exibição no Brasil. */
-  phoneLabel: '(31) 9 9792-5992',
+  /** Telefones para exibição no site. */
+  phones: [
+    { label: '(38) 9 9837-0303', tel: '+5538998370303' },
+    { label: '(38) 9 9930-7168', tel: '+5538999307168' },
+  ],
 
   /** WhatsApp somente números (55 + número). */
-  whatsapp: '5531979215992',
+  whatsapp: '5538999307168',
 
-  /** Endereço placeholder — substitua pelo endereço real. */
-  address: 'Av. Paulista, 0000 — Cj. 000, Bela Vista\nSão Paulo — SP, 01310-100',
+  /** Endereço institucional. */
+  address: 'Rua Desembargador Elias Pintos, 296\nCurvelo — MG',
 
   /** Horário de atendimento exibido na seção Contato. */
   hours: 'Segunda a sexta, das 9h às 18h',

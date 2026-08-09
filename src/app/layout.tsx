@@ -122,7 +122,7 @@ const legalServiceSchema = {
   description: SITE.description,
   url: SITE.url,
   email: SITE.email,
-  telephone: SITE.phone,
+  telephone: SITE.phones[0].tel,
   foundingDate: String(SITE.foundingYear),
   areaServed: 'BR',
   priceRange: '$$',

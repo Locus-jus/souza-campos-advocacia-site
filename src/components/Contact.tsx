@@ -20,8 +20,8 @@ const CONTACT_ITEMS = [
   {
     icon: Phone,
     label: 'Telefone',
-    value: CONTACT.phoneLabel,
-    href: `tel:${CONTACT.phone.replace(/[^\d+]/g, '')}`,
+    value: CONTACT.phones.map((p) => p.label).join('\n'),
+    href: `tel:${CONTACT.phones[0].tel}`,
   },
   {
     icon: Mail,

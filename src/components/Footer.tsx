@@ -58,12 +58,17 @@ export function Footer() {
             <ul className="space-y-4 text-sm text-steel-light">
               <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                <a
-                  href={`tel:${SITE.phone.replace(/[^\d+]/g, '')}`}
-                  className="transition-colors hover:text-gold-pale"
-                >
-                  {SITE.phoneLabel}
-                </a>
+                <div className="flex flex-col gap-1">
+                  {SITE.phones.map((p) => (
+                    <a
+                      key={p.tel}
+                      href={`tel:${p.tel}`}
+                      className="transition-colors hover:text-gold-pale"
+                    >
+                      {p.label}
+                    </a>
+                  ))}
+                </div>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
