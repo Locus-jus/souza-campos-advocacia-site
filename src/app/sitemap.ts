@@ -9,6 +9,9 @@
 import type { MetadataRoute } from 'next';
 import { SITE } from '@/config/site';
 
+/** Rota estática obrigatória para funcionar com output: export. */
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {

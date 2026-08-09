@@ -1,0 +1,55 @@
+# =========================================================
+# DEPLOY PARA GITHUB PAGES
+# =========================================================
+# Gera o export estatico (pasta /out) e publica automaticamente
+# em https://locus-jus.github.io/souza-campos-advocacia-site/
+# Dispara a cada push no branch `main` (ou manualmente).
+
+name: Deploy site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Permissões do GitHub Pages.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # -------------------------------------------------------
+  # 1) Build do site estático
+  # -------------------------------------------------------
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  # -------------------------------------------------------
+  # 2) Publica o artefato no GitHub Pages
+  # -------------------------------------------------------
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
