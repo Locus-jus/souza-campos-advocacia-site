@@ -12,7 +12,7 @@
  * Imagem editável em src/config/images.ts (ABOUT_IMAGE).
  */
 
-import { BadgeCheck, ArrowRight } from 'lucide-react';
+import { BadgeCheck } from 'lucide-react';
 import { ABOUT } from '@/data/about';
 import { ABOUT_IMAGE } from '@/config/images';
 import { Reveal } from './Reveal';
@@ -37,26 +37,6 @@ export function About() {
             />
             {/* Moldura interna dourada */}
             <div aria-hidden="true" className="pointer-events-none absolute inset-6 rounded-2xl border border-gold/30" />
-
-            {/* Card flutuante com destaque */}
-            <div className="absolute bottom-8 left-8 right-8 flex items-center justify-between gap-4 rounded-2xl border border-gold/25 bg-onyx-deep/85 px-6 py-5 backdrop-blur-md">
-              <div>
-                <p className="font-display text-3xl font-semibold text-gold-pale">
-                  {ABOUT.stats[0].value}
-                  <span className="text-gold">{ABOUT.stats[0].suffix}</span>
-                </p>
-                <p className="mt-1 text-sm tracking-wide text-ivory-soft/80">
-                  {ABOUT.stats[0].label}
-                </p>
-              </div>
-              <a
-                href="#equipe"
-                aria-label="Conhecer as advogadas do escritório"
-                className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-gold/40 text-gold transition-all duration-300 hover:border-gold-pale hover:bg-gold/10"
-              >
-                <ArrowRight className="h-5 w-5" aria-hidden="true" />
-              </a>
-            </div>
           </div>
         </Reveal>
 
@@ -89,19 +69,6 @@ export function About() {
                 </li>
               ))}
             </ul>
-          </Reveal>
-
-          {/* Indicadores editáveis */}
-          <Reveal className="grid grid-cols-3 gap-4 border-t border-gold/15 pt-8">
-            {ABOUT.stats.map((stat) => (
-              <div key={stat.label} className="text-center sm:text-left">
-                <p className="font-display text-3xl font-semibold text-ivory sm:text-4xl">
-                  {stat.value}
-                  <span className="text-gold">{stat.suffix}</span>
-                </p>
-                <p className="mt-1 text-xs uppercase tracking-[0.14em] text-steel">{stat.label}</p>
-              </div>
-            ))}
           </Reveal>
         </div>
       </div>
